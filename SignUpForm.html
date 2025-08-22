@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-up form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="image">
+            <img src="/Users/sakariyaace/Downloads/signup.avif" alt="Leaf background" class="bottom">
+            <div class="top">
+                <img src="/Users/sakariyaace/Downloads/odin-lined.png" alt="Odin logo" class="text">
+                <span>ODIN</span>
+                <div class="pic">photo by <code>Halie West</code> on <code>Unsplash</code></div>
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="note">
+                <p>This is not a real online service ! You know you need something <br> like this in you life to help you realize your deepest dreams <br> Sign up <em>now</em> to get started <br><br> You <em>know</em> you want to</p>
+
+            </div>
+            <div class="form">
+                <h3 id="head">Let's do this!</h3>
+
+                <form>
+                    <div class="Firstrow">
+                        <div>
+                            <label for="firstname">FIRST NAME</label>
+                            <input type="text" id="firstname" name="firstname" placeholder="Please enter your firstname" required>
+                        </div>
+                        <div>
+                            <label for="lastname">LAST NAME</label>
+                            <input type="text" name="lastname" id="lastname" placeholder="Please Enter you last name" required>
+                        </div>
+                    </div>
+
+                    <div class="personal">
+                        <div>
+                            <label for="email">EMAIL</label>
+                            <input type="email" name="email" id="email" placeholder="Please enter your email" required>
+                        </div>
+                        <div>
+                            <label for="phone">PHONE NUMBER</label>
+                            <input type="text" name="phone" id="phone" placeholder="Please enter your phone number" pattern="[0-9]{10}" minlength="10" maxlength="12" required>
+
+                        </div>
+
+
+                    </div>
+
+                    <div class="secondrow">
+                        <div>
+                            <label for="password">PASSWORD</label>
+                            <input type="text" id="password" name="password"placeholder="Please enter password" required maxlength="14" minlength="3">
+
+                        </div>
+                        <div>
+                            <label for="passwordvalidate">CONFIRM PASSWORD</label>
+                            <input type="text" id="passwordvalidate" name="passwordconfirm" placeholder="Please confirm you password">
+                        </div>
+                    </div>
+            
+                </form>
+            </div>
+        </div>
+
+        <button class="enter">Create Account</button>
+        <p class="line">Already have an account? <a href="#">Log in</a></p>
+
+    </div> 
+    
+</body>
+</html>
